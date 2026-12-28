@@ -15,6 +15,19 @@ Mostrador analógico com aço cromado, verde-esmeralda, indicador de bateria e d
 SHA-256 da APK: `9cc00ac7ebff902481e5f9bab40940bbfa1b5da8682f93f3aa1cfdcaf175753f`
 
 
+
+## Verde Chrome Custom Depth — v0.3.0-alpha.1 (nova)
+
+**Atualiza por cima da Custom v0.2**, mesmo pacote e certificado. 12 fundos, 5 aros e 5 acabamentos de todos os ponteiros, incluindo segundos e agulhas dos pequenos mostradores. Recupera dia e bateria clássicos por omissão; permite escolher dois widgets nativos ou modos mistos. Mais profundidade no metal, marcadores e escalas.
+
+- [Descarregar APK](https://github.com/TheMask-dev/watch-faci-downloads-/raw/refs/heads/main/downloads/v0.3.0-alpha.1/Watch-Faci-Verde-Chrome-Custom-0.3.0-alpha.1.apk)
+- [12 cores](downloads/v0.3.0-alpha.1/Verde-Chrome-Depth-colors.png)
+- [Acabamentos e detalhes](downloads/v0.3.0-alpha.1/Verde-Chrome-Depth-finishes.png)
+- [Checksum SHA-256](downloads/v0.3.0-alpha.1/SHA256SUMS.txt)
+- [Notas da versão](downloads/v0.3.0-alpha.1/README.md)
+
+APK assinada e validada oficialmente WFF v1. A v0.3 aguarda teste real.
+
 ## Verde Chrome Custom — v0.2.0-alpha.1
 
 **Instala-se lado a lado com a original.** Personalização no editor nativo Wear OS: 6 cores, 3 aros, 3 acabamentos de ponteiros, segundos opcionais, dois widgets independentes e modo sempre ligado simplificado.
@@ -24,7 +37,7 @@ SHA-256 da APK: `9cc00ac7ebff902481e5f9bab40940bbfa1b5da8682f93f3aa1cfdcaf175753
 - [Checksum SHA-256](downloads/v0.2.0-alpha.1/SHA256SUMS.txt)
 - [Notas da versão](downloads/v0.2.0-alpha.1/README.md)
 
-APK assinada, validada oficialmente WFF v1. O teste do editor no Xiaomi está pendente. Não é necessário desinstalar a versão inicial.
+APK assinada, validada oficialmente WFF v1. Editor, mudanças de fundo/aro/ponteiros e widgets confirmados pelo proprietário num vídeo do Xiaomi. Não é necessário desinstalar a versão inicial.
 
 ## Instalar no teu relógio
 A APK é um mostrador Wear OS 4+ (API 33+), não uma aplicação Android normal para o telemóvel.
