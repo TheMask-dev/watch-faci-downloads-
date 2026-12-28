@@ -5,7 +5,7 @@ Mostradores originais para relógios Wear OS. Concebidos por TheMask, inicialmen
 ## Verde Chrome
 Mostrador analógico com aço cromado, verde-esmeralda, indicador de bateria e dia da semana, e modo Always-On. Sem publicidade e sem necessidade de ligação à Internet.
 
-**Estado:** pré-release v0.1.0-alpha.1 publicada, assinada e validada oficialmente para WFF 1. Teste em Xiaomi real ainda pendente.
+**Estado:** pré-release v0.1.0-alpha.1 publicada, assinada e validada oficialmente para WFF 1. Instalação e funcionamento básico confirmados pelo proprietário no Xiaomi Watch 2 Pro.
 
 ## Descarregar
 - [Descarregar APK Verde Chrome v0.1.0-alpha.1](https://github.com/TheMask-dev/watch-faci-downloads-/releases/download/v0.1.0-alpha.1/Watch-Faci-Verde-Chrome-0.1.0-alpha.1.apk)
@@ -13,6 +13,18 @@ Mostrador analógico com aço cromado, verde-esmeralda, indicador de bateria e d
 - [Todas as versões](https://github.com/TheMask-dev/watch-faci-downloads-/releases)
 
 SHA-256 da APK: `9cc00ac7ebff902481e5f9bab40940bbfa1b5da8682f93f3aa1cfdcaf175753f`
+
+
+## Verde Chrome Custom — v0.2.0-alpha.1
+
+**Instala-se lado a lado com a original.** Personalização no editor nativo Wear OS: 6 cores, 3 aros, 3 acabamentos de ponteiros, segundos opcionais, dois widgets independentes e modo sempre ligado simplificado.
+
+- [Descarregar APK](https://github.com/TheMask-dev/watch-faci-downloads-/raw/refs/heads/main/downloads/v0.2.0-alpha.1/Watch-Faci-Verde-Chrome-Custom-0.2.0-alpha.1.apk)
+- [Pré-visualização das seis cores](downloads/v0.2.0-alpha.1/Custom-Edition-colors.png)
+- [Checksum SHA-256](downloads/v0.2.0-alpha.1/SHA256SUMS.txt)
+- [Notas da versão](downloads/v0.2.0-alpha.1/README.md)
+
+APK assinada, validada oficialmente WFF v1. O teste do editor no Xiaomi está pendente. Não é necessário desinstalar a versão inicial.
 
 ## Instalar no teu relógio
 A APK é um mostrador Wear OS 4+ (API 33+), não uma aplicação Android normal para o telemóvel.
@@ -23,6 +35,6 @@ A APK é um mostrador Wear OS 4+ (API 33+), não uma aplicação Android normal 
 4. Mantém premido o mostrador do relógio e escolhe **Verde Chrome**.
 5. Desativa a depuração após a instalação.
 
-As versões alpha são experimentais. Não foram ainda testadas num Xiaomi real e poderão exigir desinstalação para futuras atualizações se a chave de desenvolvimento mudar.
+As versões alpha são experimentais. A versão original foi testada no relógio pelo proprietário. A Custom Edition está a aguardar teste em hardware. A chave de desenvolvimento pode mudar entre builds.
 
 Este repositório é apenas para distribuição de APKs autorizadas, checksums e notas de versão. Não contém o código-fonte privado.
