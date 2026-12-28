@@ -5,10 +5,14 @@ Mostradores originais para relógios Wear OS. Concebidos por TheMask, inicialmen
 ## Verde Chrome
 Mostrador analógico com aço cromado, verde-esmeralda, indicador de bateria e dia da semana, e modo Always-On. Sem publicidade e sem necessidade de ligação à Internet.
 
-**Estado:** primeira APK de teste em preparação. Ainda não existe uma release validada.
+**Estado:** pré-release v0.1.0-alpha.1 publicada, assinada e validada oficialmente para WFF 1. Teste em Xiaomi real ainda pendente.
 
 ## Descarregar
-Quando a primeira versão estiver disponível, encontra a APK e a sua soma SHA-256 na página [Releases](https://github.com/TheMask-dev/watch-faci-downloads-/releases).
+- [Descarregar APK Verde Chrome v0.1.0-alpha.1](https://github.com/TheMask-dev/watch-faci-downloads-/releases/download/v0.1.0-alpha.1/Watch-Faci-Verde-Chrome-0.1.0-alpha.1.apk)
+- [Pré-visualização e checksum SHA-256](https://github.com/TheMask-dev/watch-faci-downloads-/releases/tag/v0.1.0-alpha.1)
+- [Todas as versões](https://github.com/TheMask-dev/watch-faci-downloads-/releases)
+
+SHA-256 da APK: `9cc00ac7ebff902481e5f9bab40940bbfa1b5da8682f93f3aa1cfdcaf175753f`
 
 ## Instalar no teu relógio
 A APK é um mostrador Wear OS 4+ (API 33+), não uma aplicação Android normal para o telemóvel.
