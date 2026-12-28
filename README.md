@@ -2,6 +2,14 @@
 
 Mostradores originais para relógios Wear OS. Concebidos por TheMask, inicialmente para o Xiaomi Watch 2 Pro.
 
+## Verde Chrome Custom Signature — v0.4.0-alpha.1 (nova)
+
+- [Descarregar APK](https://github.com/TheMask-dev/watch-faci-downloads-/raw/refs/heads/main/downloads/v0.4.0-alpha.1/Watch-Faci-Verde-Chrome-Custom-0.4.0-alpha.1.apk)
+- [Pré-visualização](downloads/v0.4.0-alpha.1/Signature-Edition-preview.png)
+- [Notas](downloads/v0.4.0-alpha.1/README.md) · [SHA-256](downloads/v0.4.0-alpha.1/SHA256SUMS.txt)
+
+Atualização direta da v0.3. Opção dos segundos em português/inglês, assinatura original/oculta e espaço para widget de texto. O teclado de assinatura ainda não está disponível; a versão principal está pronta para teste.
+
 ## Verde Chrome
 Mostrador analógico com aço cromado, verde-esmeralda, indicador de bateria e dia da semana, e modo Always-On. Sem publicidade e sem necessidade de ligação à Internet.
 
@@ -16,7 +24,7 @@ SHA-256 da APK: `9cc00ac7ebff902481e5f9bab40940bbfa1b5da8682f93f3aa1cfdcaf175753
 
 
 
-## Verde Chrome Custom Depth — v0.3.0-alpha.1 (nova)
+## Verde Chrome Custom Depth — v0.3.0-alpha.1
 
 **Atualiza por cima da Custom v0.2**, mesmo pacote e certificado. 12 fundos, 5 aros e 5 acabamentos de todos os ponteiros, incluindo segundos e agulhas dos pequenos mostradores. Recupera dia e bateria clássicos por omissão; permite escolher dois widgets nativos ou modos mistos. Mais profundidade no metal, marcadores e escalas.
 
