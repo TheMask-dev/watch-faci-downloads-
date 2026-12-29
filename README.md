@@ -2,7 +2,15 @@
 
 Mostradores originais para relógios Wear OS. Concebidos por TheMask, inicialmente para o Xiaomi Watch 2 Pro.
 
-## Verde Chrome Custom Atelier — v0.5.0-alpha.1 (nova)
+## Verde Chrome Custom — Prestige Collection v0.6.0-alpha.1 (nova)
+
+- [Descarregar APK](https://github.com/TheMask-dev/watch-faci-downloads-/raw/refs/heads/main/downloads/v0.6.0-alpha.1/Watch-Faci-Verde-Chrome-Custom-0.6.0-alpha.1.apk)
+- [Pré-visualização dos 8 temas](downloads/v0.6.0-alpha.1/Prestige-Collection-preview.png)
+- [Mostradores inferiores](downloads/v0.6.0-alpha.1/Prestige-Collection-displays.png) · [Notas](downloads/v0.6.0-alpha.1/README.md) · [SHA-256](downloads/v0.6.0-alpha.1/SHA256SUMS.txt)
+
+6 temas Prestige, modos Desportivo/Noturno, índices e acabamentos separados, vidro de safira, engrenagens estáticas/animadas, 24h, segundo fuso, widget extra e fitness. Atualiza sobre v0.5; validação WFF 1 aprovada. Teste físico pendente.
+
+## Verde Chrome Custom Atelier — v0.5.0-alpha.1
 
 - [Descarregar APK](https://github.com/TheMask-dev/watch-faci-downloads-/raw/refs/heads/main/downloads/v0.5.0-alpha.1/Watch-Faci-Verde-Chrome-Custom-0.5.0-alpha.1.apk)
 - [Seis combinações reais de arte](downloads/v0.5.0-alpha.1/Atelier-Edition-preview.png)
