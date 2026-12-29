@@ -1,1 +1,2 @@
 18d455b29a81ef8391ee2686c6d7ad9a407582842488197d120edcc945e05dc4  Watch-Faci-Verde-Chrome-Custom-0.6.0-alpha.1.apk
+dfd61fb0ddd17023751ab0679f6faac876f5cd07d1d746402819f0f6fc9aa3bf  Watch-Faci-Signature-0.1.0-alpha.1.apk

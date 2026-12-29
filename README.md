@@ -5,6 +5,7 @@ Mostradores originais para relógios Wear OS. Concebidos por TheMask, inicialmen
 ## Verde Chrome Custom — Prestige Collection v0.6.0-alpha.1 (nova)
 
 - [Descarregar APK](https://github.com/TheMask-dev/watch-faci-downloads-/raw/refs/heads/main/downloads/v0.6.0-alpha.1/Watch-Faci-Verde-Chrome-Custom-0.6.0-alpha.1.apk)
+- [APK auxiliar opcional para escrever a assinatura](https://github.com/TheMask-dev/watch-faci-downloads-/raw/refs/heads/main/downloads/v0.6.0-alpha.1/Watch-Faci-Signature-0.1.0-alpha.1.apk)
 - [Pré-visualização dos 8 temas](downloads/v0.6.0-alpha.1/Prestige-Collection-preview.png)
 - [Mostradores inferiores](downloads/v0.6.0-alpha.1/Prestige-Collection-displays.png) · [Notas](downloads/v0.6.0-alpha.1/README.md) · [SHA-256](downloads/v0.6.0-alpha.1/SHA256SUMS.txt)
 
